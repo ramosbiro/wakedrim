@@ -34,6 +34,7 @@ If you rely on many alarms, you know the pain: new phone, everything gone. Waked
 - 26 original sounds, device ringtones or your own music
 - "Will it ring?" check with a 10-second test alarm
 - Home screen widget to turn a group on or off
+- **Wear OS watch app** (beta): vibrates on your wrist, and Snooze or Stop works on both devices. <br><img src="imagens/relogio.png" width="150" alt="Alarm ringing on the watch" />
 
 <div align="center"><img src="imagens/grupo.png" width="24%" alt="Alarm group" /> <img src="imagens/quando-tocar.png" width="24%" alt="Ringing options" /> <img src="imagens/vai-tocar.png" width="24%" alt="Will it ring check" /> <img src="imagens/cores.png" width="24%" alt="Color picker" /></div>
 

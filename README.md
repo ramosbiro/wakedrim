@@ -40,6 +40,7 @@ Quem usa muitos alarmes conhece a dor: trocou de celular, perde tudo. O Wakedrim
 - Data marcada, nome, duplicar, pular só o próximo
 - Deslize para excluir, com desfazer
 - Widget que liga ou desliga o grupo
+- **App para relógio Wear OS** (beta): vibra no pulso, e Adiar ou Parar vale nos dois aparelhos. <br><img src="imagens/relogio.png" width="150" alt="Alarme tocando no relógio" />
 
 <img src="imagens/widget.png" width="280" alt="Widget do grupo Trabalho" />
 

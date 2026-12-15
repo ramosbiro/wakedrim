@@ -1,5 +1,10 @@
 # Versões
 
+## 0.4.0 — 15/12/2026
+- App para relógio Wear OS: o alarme vibra no pulso, e Adiar ou Parar vale nos dois aparelhos.
+- Topo novo: a hora do próximo alarme em destaque e um anel com o tempo que falta. Tocar abre o alarme.
+- Barras para deixar os cartões transparentes e para clarear ou reforçar a imagem de fundo.
+
 ## 0.3.0 — 15/12/2026
 - Tela do alarme personalizada: cada alarme com o seu fundo, entre 6 cenas, céu da hora, cor ou a sua foto.
 - Puxe o sol para qualquer lado: setas mostram o gesto, e ele fica verde quando já pode soltar.
