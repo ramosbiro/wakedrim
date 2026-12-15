@@ -1,5 +1,10 @@
 # Versões
 
+## 0.6.0 — 15/12/2026
+- Cinco widgets novos: próximo alarme com contagem regressiva, relógio digital, digital vertical, analógico e mundial.
+- Cada widget com a sua transparência e cor, e prévia ao vivo, em Ajustes > Widgets.
+- O nome do alarme ficou fácil de achar: agora é um campo com lápis.
+
 ## 0.5.0 — 15/12/2026
 - 52 idiomas, com busca na lista. Datas, dias e plurais no formato de cada língua.
 - Árabe, hebraico, persa e urdu com a tela inteira da direita para a esquerda.

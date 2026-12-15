@@ -40,6 +40,7 @@ Quem usa muitos alarmes conhece a dor: trocou de celular, perde tudo. O Wakedrim
 - Data marcada, nome, duplicar, pular só o próximo
 - Deslize para excluir, com desfazer
 - Widget que liga ou desliga o grupo
+- **Mais cinco widgets**: próximo alarme com contagem regressiva, relógio digital, digital vertical, analógico e mundial, cada um com a sua transparência e cor. <br><img src="imagens/widgets.png" width="420" alt="Widgets na tela inicial e na galeria" />
 - **App para relógio Wear OS** (beta): vibra no pulso, e Adiar ou Parar vale nos dois aparelhos. <br><img src="imagens/relogio.png" width="150" alt="Alarme tocando no relógio" />
 
 <img src="imagens/widget.png" width="280" alt="Widget do grupo Trabalho" />
@@ -81,7 +82,9 @@ Sem anúncios, sem cadastro e sem coleta de dados. Os alarmes ficam no aparelho 
 Kotlin Multiplatform e Compose Multiplatform, com agendamento nativo do Android. Sons sintetizados por código, especialmente para o app. Cada versão passa por testes automáticos das regras de horário, inclusive horário de verão.
 
 ## Próximos passos
-- [ ] Mais widgets, relógio mundial, cronômetro e timer
+- [x] Widgets de relógio, mundial e próximo alarme
+- [ ] Previsão do tempo na tela do alarme
+- [ ] Relógio mundial, cronômetro e timer no app
 - [ ] Resumo do dia ao acordar
 - [x] 52 idiomas, com tela da direita para a esquerda em árabe, hebraico, persa e urdu
 - [ ] Sincronização entre aparelhos
