@@ -1,5 +1,10 @@
 # Versões
 
+## 0.2.1 — 15/12/2026
+- Toque no nome do grupo para mudar ali mesmo.
+- Ao criar um grupo arrastando, o app já pergunta o nome.
+- Botão dentro do grupo para escolher quais alarmes fazem parte.
+
 ## 0.2.0 — 15/12/2026
 - Nome novo: agora o app se chama Wakedrim.
 - O app se atualiza sozinho: confere ao abrir, baixa e instala.
