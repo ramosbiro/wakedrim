@@ -9,7 +9,7 @@
 
 </div>
 
-> **Beta 0.1.0.** Android 8.0 or newer, about 3 MB. English, Portuguese and Spanish.
+> **Beta 0.1.1.** Android 8.0 or newer, about 3 MB. English, Portuguese and Spanish.
 
 ## Why Alvora
 **Your alarms move with you.** Android backup saves everything to your Google account and restores it on your new phone, groups and repeats included, already set to ring. You can also save a copy to a file.
@@ -21,7 +21,7 @@
 **Make it yours.** Light, dark or system theme, ready-made combinations, a background image, and any color for background, cards, text and accent.
 
 ## Features
-- Weekly repeats, specific dates, names, skip next, duplicate, swipe to delete with undo
+- Type the time or spin the wheel, drag across days to select them, weekly repeats, specific dates, names, skip next, duplicate, swipe to delete with undo
 - 26 original sounds, device ringtones or your own music; per-alarm volume and gentle start
 - Pop-up or full screen; pull the sun up to stop; volume buttons snooze
 - Home screen widget to turn a group on or off

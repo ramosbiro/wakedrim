@@ -9,7 +9,7 @@
 
 </div>
 
-> **Beta 0.1.0.** Android 8.0 ou mais novo, cerca de 3 MB. Em português, inglês e espanhol.
+> **Beta 0.1.1.** Android 8.0 ou mais novo, cerca de 3 MB. Em português, inglês e espanhol.
 
 ## Por que o Alvora
 
@@ -25,7 +25,7 @@
 
 | | |
 |---|---|
-| **Alarmes** | Repetição por dia, data marcada, nome, pular só o próximo toque, duplicar, deslizar para excluir e desfazer |
+| **Alarmes** | Digite o horário ou gire a roda, arraste o dedo para marcar os dias, repetição, data marcada, nome, pular só o próximo toque, duplicar, deslizar para excluir e desfazer |
 | **Sons** | 26 sons próprios, toques do aparelho ou as suas músicas. Volume por alarme e início suave |
 | **Ao tocar** | Pop-up ou tela cheia, você escolhe. Puxe o sol para cima para parar; os botões de volume fazem soneca |
 | **Soneca** | De 1 a 30 minutos, até 10 vezes |
