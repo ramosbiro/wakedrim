@@ -1,47 +1,96 @@
 <div align="center">
 
-# 🌅 Alvora
-**O despertador que se adapta a você.**
+<img src="imagens/banner.png" width="100%" alt="Wakedrim: o despertador que se adapta a você" />
 
-[⬇️ Baixar para Android](https://github.com/ramosbiro/alvora/releases/latest) · [English](./README.en.md) · [Versões](https://github.com/ramosbiro/alvora/releases)
+[![versão](https://img.shields.io/github/v/release/ramosbiro/wakedrim?label=versão&color=D9601A)](https://github.com/ramosbiro/wakedrim/releases/latest) ![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-Compose-7F52FF?logo=kotlin&logoColor=white) ![Idiomas](https://img.shields.io/badge/Idiomas-PT%20%7C%20EN%20%7C%20ES-4FB3F2)
 
-<img src="imagens/1-inicio.png" width="24%" alt="Tela inicial com o próximo alarme e os grupos" /> <img src="imagens/2-editar.png" width="24%" alt="Edição de um alarme" /> <img src="imagens/3-tocando.png" width="24%" alt="Alarme tocando às 6 horas" /> <img src="imagens/6-claro.png" width="24%" alt="Tema claro" />
+### [⬇️ Baixar para Android](https://github.com/ramosbiro/wakedrim/releases/latest)
+[English](./README.en.md) · [Histórico de versões](./CHANGELOG.md) · [Enviar sugestão](https://github.com/ramosbiro/wakedrim/issues/new)
 
 </div>
 
-> **Beta 0.1.1.** Android 8.0 ou mais novo, cerca de 3 MB. Em português, inglês e espanhol.
+Quem usa muitos alarmes conhece a dor: trocou de celular, perde tudo. O Wakedrim nasceu para resolver isso e, de quebra, ser um despertador bonito, flexível e em que dá para confiar.
 
-## Por que o Alvora
+## Conheça
 
-**Seus alarmes voltam com você.** O backup do Android guarda tudo na sua conta Google e devolve no celular novo, com grupos e repetições, já marcados para tocar. Também dá para salvar uma cópia em arquivo.
+<div align="center">
 
-**Grupos com um toque.** Arraste um alarme sobre outro e pronto. Entrou de férias? Desligue o grupo "Trabalho" inteiro. Ao religar, ele volta como estava: só os alarmes que você usava.
+<img src="imagens/inicio.png" width="24%" alt="Tela inicial com o próximo alarme e os grupos" /> <img src="imagens/editar.png" width="24%" alt="Edição do alarme" /> <img src="imagens/tocando.png" width="24%" alt="Alarme tocando às 6 horas" /> <img src="imagens/claro.png" width="24%" alt="Tema claro" />
 
-**Feito para tocar.** Toca com a tela bloqueada, com o volume do alarme baixo e mesmo se o celular reiniciar de madrugada, antes de você digitar a senha. Se a sua música tiver sido apagada, um som do app entra no lugar.
+</div>
 
-**Com a sua cara.** Claro, escuro ou conforme o sistema, combinações prontas, imagem de fundo e qualquer cor para fundo, cartões, texto e destaque.
-
-## O que ele faz
+## Por que o Wakedrim
 
 | | |
 |---|---|
-| **Alarmes** | Digite o horário ou gire a roda, arraste o dedo para marcar os dias, repetição, data marcada, nome, pular só o próximo toque, duplicar, deslizar para excluir e desfazer |
-| **Sons** | 26 sons próprios, toques do aparelho ou as suas músicas. Volume por alarme e início suave |
-| **Ao tocar** | Pop-up ou tela cheia, você escolhe. Puxe o sol para cima para parar; os botões de volume fazem soneca |
-| **Soneca** | De 1 a 30 minutos, até 10 vezes |
-| **Widget** | Ligue e desligue um grupo direto da tela inicial |
-| **Horizonte** | O sol caminha no arco conforme o próximo alarme se aproxima, e cada cartão tem a cor do céu daquela hora |
+| ☁️ **Seus alarmes voltam com você** | O backup do Android guarda tudo na sua conta Google e devolve no celular novo, com grupos e repetições, já marcados para tocar. Também dá para salvar uma cópia em arquivo. |
+| 🗂️ **Grupos com um toque** | Arraste um alarme sobre outro e pronto. Entrou de férias? Desligue o "Trabalho" inteiro. Ao religar, voltam só os que você usava. |
+| ⏰ **Feito para tocar** | Com a tela bloqueada, com o volume baixo e mesmo se o celular reiniciar de madrugada, antes de você digitar a senha. |
+| 🎨 **Com a sua cara** | Claro, escuro ou do sistema, combinações prontas, imagem de fundo e qualquer cor. |
+| 🔄 **Sempre atualizado** | Confere, baixa e instala a versão nova sozinho. |
 
-<div align="center"><img src="imagens/4-popup-ou-tela-cheia.png" width="30%" alt="Escolha entre pop-up e tela cheia" /> <img src="imagens/5-cores.png" width="30%" alt="Seletor de cores" /> <img src="imagens/7-widget.png" width="34%" alt="Widget de grupo" /></div>
+## Recursos
+
+<table>
+<tr><td width="30%"><img src="imagens/grupo.png" width="100%" alt="Grupo de alarmes" /></td><td>
+
+**Alarmes e grupos**
+- Digite o horário (0730) ou gire a roda
+- Arraste o dedo pelos dias para marcar a semana
+- Data marcada, nome, duplicar, pular só o próximo
+- Deslize para excluir, com desfazer
+- Widget que liga ou desliga o grupo
+
+<img src="imagens/widget.png" width="280" alt="Widget do grupo Trabalho" />
+
+</td></tr>
+<tr><td width="30%"><img src="imagens/quando-tocar.png" width="100%" alt="Opções de quando o alarme toca" /></td><td>
+
+**Na hora de tocar**
+- Pop-up ou tela cheia, você escolhe
+- Puxe o sol para cima para parar
+- Soneca de 1 a 30 minutos, também pelos botões de volume
+- Aviso antes, com opção de pular só aquele
+- Fala a hora e o nome do alarme ao parar
+- 26 sons próprios, toques do aparelho ou as suas músicas
+
+</td></tr>
+<tr><td width="30%"><img src="imagens/vai-tocar.png" width="100%" alt="Conferência de que o alarme vai tocar" /></td><td>
+
+**"Vai tocar?"**
+- Confere notificações, hora exata, tela bloqueada e bateria
+- Alarme de teste em 10 segundos
+
+</td></tr>
+</table>
+
+<div align="center"><img src="imagens/ajustes.png" width="30%" alt="Ajustes por assunto" /> <img src="imagens/cores.png" width="30%" alt="Seletor de cores" /> <img src="imagens/sobre.png" width="30%" alt="Sobre, com o histórico" /></div>
+
+## Como instalar
+1. Baixe o `.apk` da [última versão](https://github.com/ramosbiro/wakedrim/releases/latest) e abra.
+2. Permita a instalação quando o Android perguntar.
+3. Na primeira vez, permita as notificações, para o alarme aparecer na tela.
+
+Depois disso, ele se atualiza sozinho.
 
 ## Privacidade
-Sem anúncios, sem cadastro e sem coleta de dados. Os alarmes ficam no seu aparelho e no backup do Android, na sua conta Google.
+Sem anúncios, sem cadastro e sem coleta de dados. Os alarmes ficam no aparelho e no backup do Android, na sua conta Google. A única consulta à internet é para saber se há versão nova aqui no GitHub.
+
+## Tecnologia
+Kotlin Multiplatform e Compose Multiplatform, com agendamento nativo do Android. Sons sintetizados por código, especialmente para o app. Cada versão passa por testes automáticos das regras de horário, inclusive horário de verão.
 
 ## Próximos passos
-Mais widgets, relógio mundial, cronômetro e timer · resumo do dia ao acordar · mais idiomas · sincronização entre aparelhos · Google Play
-
-## Instalar
-Baixe o `.apk` da [última versão](https://github.com/ramosbiro/alvora/releases/latest), abra e permita a instalação. Na primeira vez, permita as notificações, para o alarme aparecer na tela.
+- [ ] Mais widgets, relógio mundial, cronômetro e timer
+- [ ] Resumo do dia ao acordar
+- [ ] Mais idiomas
+- [ ] Sincronização entre aparelhos
+- [ ] Google Play e iPhone
 
 ---
-© 2026 [Leandro Ramos](https://github.com/ramosbiro). Todos os direitos reservados. O código do aplicativo não fica aqui.
+<div align="center">
+
+Feito por [Leandro Ramos](https://github.com/ramosbiro) · [LinkedIn](https://www.linkedin.com/in/ramosbiro)
+
+© 2026 Leandro Ramos. Todos os direitos reservados. O código do aplicativo não fica aqui.
+
+</div>

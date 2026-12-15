@@ -1,33 +1,53 @@
 <div align="center">
 
-# 🌅 Alvora
-**The alarm clock that adapts to you.**
+<img src="imagens/banner.png" width="100%" alt="Wakedrim: the alarm clock that adapts to you" />
 
-[⬇️ Download for Android](https://github.com/ramosbiro/alvora/releases/latest) · [Português](./README.md) · [Releases](https://github.com/ramosbiro/alvora/releases)
+[![version](https://img.shields.io/github/v/release/ramosbiro/wakedrim?label=version&color=D9601A)](https://github.com/ramosbiro/wakedrim/releases/latest) ![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-Compose-7F52FF?logo=kotlin&logoColor=white) ![Languages](https://img.shields.io/badge/Languages-PT%20%7C%20EN%20%7C%20ES-4FB3F2)
 
-<img src="imagens/1-inicio.png" width="24%" alt="Home screen with next alarm and groups" /> <img src="imagens/2-editar.png" width="24%" alt="Editing an alarm" /> <img src="imagens/3-tocando.png" width="24%" alt="Alarm ringing at 6 AM" /> <img src="imagens/6-claro.png" width="24%" alt="Light theme" />
+### [⬇️ Download for Android](https://github.com/ramosbiro/wakedrim/releases/latest)
+[Português](./README.md) · [Version history](./CHANGELOG.md) · [Send a suggestion](https://github.com/ramosbiro/wakedrim/issues/new)
 
 </div>
 
-> **Beta 0.1.1.** Android 8.0 or newer, about 3 MB. English, Portuguese and Spanish.
+If you rely on many alarms, you know the pain: new phone, everything gone. Wakedrim was built to fix that, and to be a beautiful, flexible alarm clock you can trust.
 
-## Why Alvora
-**Your alarms move with you.** Android backup saves everything to your Google account and restores it on your new phone, groups and repeats included, already set to ring. You can also save a copy to a file.
+<div align="center">
 
-**One-tap groups.** Drag one alarm onto another. On vacation? Turn off the whole "Work" group. Turn it back on and only the alarms you were using return.
+<img src="imagens/inicio.png" width="24%" alt="Home screen with next alarm and groups" /> <img src="imagens/editar.png" width="24%" alt="Editing an alarm" /> <img src="imagens/tocando.png" width="24%" alt="Alarm ringing at 6 AM" /> <img src="imagens/claro.png" width="24%" alt="Light theme" />
 
-**Built to ring.** It rings with the screen locked, with the alarm volume turned down, and even if the phone restarts overnight, before you enter your PIN. If your song was deleted, a built-in sound takes over.
+</div>
 
-**Make it yours.** Light, dark or system theme, ready-made combinations, a background image, and any color for background, cards, text and accent.
+## Why Wakedrim
+| | |
+|---|---|
+| ☁️ **Your alarms move with you** | Android backup saves everything to your Google account and restores it on your new phone, groups and repeats included, already set to ring. You can also save a copy to a file. |
+| 🗂️ **One-tap groups** | Drag one alarm onto another. On vacation? Turn off the whole "Work" group. Turn it back on and only the ones you were using return. |
+| ⏰ **Built to ring** | With the screen locked, with the volume low, and even if the phone restarts overnight, before you enter your PIN. |
+| 🎨 **Make it yours** | Light, dark or system theme, ready-made combinations, a background image and any color. |
+| 🔄 **Always up to date** | It checks, downloads and installs new versions by itself. |
 
 ## Features
-- Type the time or spin the wheel, drag across days to select them, weekly repeats, specific dates, names, skip next, duplicate, swipe to delete with undo
-- 26 original sounds, device ringtones or your own music; per-alarm volume and gentle start
+- Type the time (0730) or spin the wheel; drag across days to select them
+- Specific dates, names, duplicate, skip next, swipe to delete with undo
 - Pop-up or full screen; pull the sun up to stop; volume buttons snooze
+- Heads-up before ringing; speaks the time and alarm name when stopped
+- 26 original sounds, device ringtones or your own music
+- "Will it ring?" check with a 10-second test alarm
 - Home screen widget to turn a group on or off
 
+<div align="center"><img src="imagens/grupo.png" width="24%" alt="Alarm group" /> <img src="imagens/quando-tocar.png" width="24%" alt="Ringing options" /> <img src="imagens/vai-tocar.png" width="24%" alt="Will it ring check" /> <img src="imagens/cores.png" width="24%" alt="Color picker" /></div>
+
 ## Privacy
-No ads, no sign-up, no data collection.
+No ads, no sign-up, no data collection. The only internet request is to check GitHub for a new version.
+
+## Technology
+Kotlin Multiplatform and Compose Multiplatform with native Android scheduling. Sounds are synthesized by code for the app. Every release passes automated tests of the scheduling rules, including daylight saving time.
 
 ---
-© 2026 [Leandro Ramos](https://github.com/ramosbiro). All rights reserved. The app's source code is not hosted here.
+<div align="center">
+
+Made by [Leandro Ramos](https://github.com/ramosbiro) · [LinkedIn](https://www.linkedin.com/in/ramosbiro)
+
+© 2026 Leandro Ramos. All rights reserved. The app's source code is not hosted here.
+
+</div>
