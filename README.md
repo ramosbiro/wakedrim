@@ -2,7 +2,7 @@
 
 <img src="imagens/banner.png" width="100%" alt="Wakedrim: o despertador que se adapta a você" />
 
-[![versão](https://img.shields.io/github/v/release/ramosbiro/wakedrim?label=versão&color=D9601A)](https://github.com/ramosbiro/wakedrim/releases/latest) ![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-Compose-7F52FF?logo=kotlin&logoColor=white) ![Idiomas](https://img.shields.io/badge/Idiomas-PT%20%7C%20EN%20%7C%20ES-4FB3F2)
+[![versão](https://img.shields.io/github/v/release/ramosbiro/wakedrim?label=versão&color=D9601A)](https://github.com/ramosbiro/wakedrim/releases/latest) ![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-Compose-7F52FF?logo=kotlin&logoColor=white) ![Idiomas](https://img.shields.io/badge/Idiomas-52-4FB3F2)
 
 ### [⬇️ Baixar para Android](https://github.com/ramosbiro/wakedrim/releases/latest)
 [English](./README.en.md) · [Histórico de versões](./CHANGELOG.md) · [Enviar sugestão](https://github.com/ramosbiro/wakedrim/issues/new)
@@ -83,7 +83,7 @@ Kotlin Multiplatform e Compose Multiplatform, com agendamento nativo do Android.
 ## Próximos passos
 - [ ] Mais widgets, relógio mundial, cronômetro e timer
 - [ ] Resumo do dia ao acordar
-- [ ] Mais idiomas
+- [x] 52 idiomas, com tela da direita para a esquerda em árabe, hebraico, persa e urdu
 - [ ] Sincronização entre aparelhos
 - [ ] Google Play e iPhone
 

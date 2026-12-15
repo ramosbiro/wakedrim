@@ -1,5 +1,9 @@
 # Versões
 
+## 0.5.0 — 15/12/2026
+- 52 idiomas, com busca na lista. Datas, dias e plurais no formato de cada língua.
+- Árabe, hebraico, persa e urdu com a tela inteira da direita para a esquerda.
+
 ## 0.4.0 — 15/12/2026
 - App para relógio Wear OS: o alarme vibra no pulso, e Adiar ou Parar vale nos dois aparelhos.
 - Topo novo: a hora do próximo alarme em destaque e um anel com o tempo que falta. Tocar abre o alarme.
