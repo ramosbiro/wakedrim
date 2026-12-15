@@ -1,5 +1,11 @@
 # Versões
 
+## 0.3.0 — 15/12/2026
+- Tela do alarme personalizada: cada alarme com o seu fundo, entre 6 cenas, céu da hora, cor ou a sua foto.
+- Puxe o sol para qualquer lado: setas mostram o gesto, e ele fica verde quando já pode soltar.
+- Pop-up novo, com a hora grande e botões largos.
+- As 6 cenas também servem de fundo do aplicativo.
+
 ## 0.2.1 — 15/12/2026
 - Toque no nome do grupo para mudar ali mesmo.
 - Ao criar um grupo arrastando, o app já pergunta o nome.
