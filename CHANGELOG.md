@@ -1,5 +1,9 @@
 # Versões
 
+## 0.7.1 — 16/12/2026
+- O aviso "Foi para a lixeira" agora segue as cores do app, no claro e no escuro.
+- "Desfazer" aparece também ao excluir um grupo na página dele ou um alarme pela edição.
+
 ## 0.7.0 — 16/12/2026
 - Lixeira: alarmes e grupos excluídos ficam guardados por 30 dias, em Ajustes > Lixeira. Dá para restaurar ou esvaziar.
 - Agora dá para excluir um grupo, ou só desfazê-lo e manter os alarmes: botão na página do grupo ou toque longo nele.
