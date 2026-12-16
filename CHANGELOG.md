@@ -1,5 +1,8 @@
 # Versões
 
+## 0.9.1 — 16/12/2026
+- A atualização aparece enquanto baixa: barra com a porcentagem em todas as abas e na área de notificação.
+
 ## 0.9.0 — 16/12/2026
 - Relógio mundial, cronômetro e timer: quatro abas embaixo, e o tempo que está correndo aparece na própria aba.
 - Relógio mundial: arraste a barra e veja que horas serão em cada cidade quando aqui for outra hora.
