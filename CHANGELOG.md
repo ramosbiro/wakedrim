@@ -1,5 +1,11 @@
 # Versões
 
+## 0.8.0 — 16/12/2026
+- A cor ao lado dos alarmes agora pode ser desligada: use "Mostrar a cor" em Ajustes > Aparência, no grupo ou no alarme.
+- Segurar um grupo ou um alarme abre um menu pequeno, colado nele.
+- Ao juntar dois alarmes, Cancelar agora cancela de verdade: o grupo só é criado quando você salva o nome.
+- Menus e janelas seguem a cor da tela, inclusive com cartões transparentes.
+
 ## 0.7.1 — 16/12/2026
 - O aviso "Foi para a lixeira" agora segue as cores do app, no claro e no escuro.
 - "Desfazer" aparece também ao excluir um grupo na página dele ou um alarme pela edição.
