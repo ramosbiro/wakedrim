@@ -29,6 +29,8 @@ If you rely on many alarms, you know the pain: new phone, everything gone. Waked
 ## Features
 - Type the time (0730) or spin the wheel; drag across days to select them
 - Specific dates, names, duplicate, skip next, swipe to delete with undo
+- Deleted alarms and groups stay 30 days in the **trash**, ready to restore; pick a color per alarm, per group or for all
+- **Weather forecast on the alarm screen**: the real sky when it rings, with the temperature and the hours ahead
 - Pop-up or full screen; pull the sun up to stop; volume buttons snooze
 - Heads-up before ringing; speaks the time and alarm name when stopped
 - 26 original sounds, device ringtones or your own music
@@ -40,7 +42,7 @@ If you rely on many alarms, you know the pain: new phone, everything gone. Waked
 <div align="center"><img src="imagens/grupo.png" width="24%" alt="Alarm group" /> <img src="imagens/quando-tocar.png" width="24%" alt="Ringing options" /> <img src="imagens/vai-tocar.png" width="24%" alt="Will it ring check" /> <img src="imagens/cores.png" width="24%" alt="Color picker" /></div>
 
 ## Privacy
-No ads, no sign-up, no data collection. The only internet request is to check GitHub for a new version.
+No ads, no sign-up, no data collection. The app only goes online to check GitHub for a new version and, if you pick an area, to fetch the weather forecast. Only the approximate area is sent, nothing that identifies you. Forecast by [MET Norway](https://www.met.no/) (CC BY 4.0).
 
 ## Technology
 Kotlin Multiplatform and Compose Multiplatform with native Android scheduling. Sounds are synthesized by code for the app. Every release passes automated tests of the scheduling rules, including daylight saving time.

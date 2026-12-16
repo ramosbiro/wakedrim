@@ -38,7 +38,8 @@ Quem usa muitos alarmes conhece a dor: trocou de celular, perde tudo. O Wakedrim
 - Digite o horário (0730) ou gire a roda
 - Arraste o dedo pelos dias para marcar a semana
 - Data marcada, nome, duplicar, pular só o próximo
-- Deslize para excluir, com desfazer
+- Deslize para excluir, com desfazer. O que foi excluído fica 30 dias na **lixeira**, e dá para restaurar
+- Cor à sua escolha, por alarme, por grupo ou para todos
 - Widget que liga ou desliga o grupo
 - **Mais cinco widgets**: próximo alarme com contagem regressiva, relógio digital, digital vertical, analógico e mundial, cada um com a sua transparência e cor. <br><img src="imagens/widgets.png" width="420" alt="Widgets na tela inicial e na galeria" />
 - **App para relógio Wear OS** (beta): vibra no pulso, e Adiar ou Parar vale nos dois aparelhos. <br><img src="imagens/relogio.png" width="150" alt="Alarme tocando no relógio" />
@@ -50,6 +51,7 @@ Quem usa muitos alarmes conhece a dor: trocou de celular, perde tudo. O Wakedrim
 
 **Na hora de tocar**
 - Pop-up ou tela cheia, você escolhe
+- **Previsão do tempo na tela do alarme**: o céu de verdade na hora do toque, com a temperatura e as próximas horas
 - Puxe o sol para cima para parar
 - Soneca de 1 a 30 minutos, também pelos botões de volume
 - Aviso antes, com opção de pular só aquele
@@ -66,7 +68,7 @@ Quem usa muitos alarmes conhece a dor: trocou de celular, perde tudo. O Wakedrim
 </td></tr>
 </table>
 
-<div align="center"><img src="imagens/ajustes.png" width="30%" alt="Ajustes por assunto" /> <img src="imagens/cores.png" width="30%" alt="Seletor de cores" /> <img src="imagens/sobre.png" width="30%" alt="Sobre, com o histórico" /></div>
+<div align="center"><img src="imagens/tempo.png" width="30%" alt="Alarme tocando com a chuva de verdade ao fundo" /> <img src="imagens/lixeira.png" width="30%" alt="Lixeira com restaurar" /> <img src="imagens/ajustes.png" width="30%" alt="Ajustes por assunto" /> <img src="imagens/cores.png" width="30%" alt="Seletor de cores" /> <img src="imagens/sobre.png" width="30%" alt="Sobre, com o histórico" /></div>
 
 ## Como instalar
 1. Baixe o `.apk` da [última versão](https://github.com/ramosbiro/wakedrim/releases/latest) e abra.
@@ -76,14 +78,14 @@ Quem usa muitos alarmes conhece a dor: trocou de celular, perde tudo. O Wakedrim
 Depois disso, ele se atualiza sozinho.
 
 ## Privacidade
-Sem anúncios, sem cadastro e sem coleta de dados. Os alarmes ficam no aparelho e no backup do Android, na sua conta Google. A única consulta à internet é para saber se há versão nova aqui no GitHub.
+Sem anúncios, sem cadastro e sem coleta de dados. Os alarmes ficam no aparelho e no backup do Android, na sua conta Google. O app só usa a internet para saber se há versão nova aqui no GitHub e, se você escolher uma região, para buscar a previsão do tempo. Nesse caso vai só a região aproximada, sem nada que identifique você. A previsão é do [MET Norway](https://www.met.no/) (CC BY 4.0).
 
 ## Tecnologia
 Kotlin Multiplatform e Compose Multiplatform, com agendamento nativo do Android. Sons sintetizados por código, especialmente para o app. Cada versão passa por testes automáticos das regras de horário, inclusive horário de verão.
 
 ## Próximos passos
 - [x] Widgets de relógio, mundial e próximo alarme
-- [ ] Previsão do tempo na tela do alarme
+- [x] Previsão do tempo na tela do alarme
 - [ ] Relógio mundial, cronômetro e timer no app
 - [ ] Resumo do dia ao acordar
 - [x] 52 idiomas, com tela da direita para a esquerda em árabe, hebraico, persa e urdu
