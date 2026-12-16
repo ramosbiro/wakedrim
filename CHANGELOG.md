@@ -1,5 +1,13 @@
 # Versões
 
+## 0.7.0 — 16/12/2026
+- Lixeira: alarmes e grupos excluídos ficam guardados por 30 dias, em Ajustes > Lixeira. Dá para restaurar ou esvaziar.
+- Agora dá para excluir um grupo, ou só desfazê-lo e manter os alarmes: botão na página do grupo ou toque longo nele.
+- Você escolhe a cor da faixa: por alarme, por grupo ou para todos, em Ajustes > Aparência. Sem escolher, ela segue a cor do céu no horário.
+- Previsão do tempo na tela do alarme: o céu de verdade na hora do toque, com sol, nuvens, chuva, neve ou tempestade em movimento.
+- Temperatura, máxima, mínima e as próximas horas logo ao acordar.
+- Escolha a região pela localização aproximada ou pelo nome da cidade, em Ajustes > Previsão do tempo.
+
 ## 0.6.0 — 15/12/2026
 - Cinco widgets novos: próximo alarme com contagem regressiva, relógio digital, digital vertical, analógico e mundial.
 - Cada widget com a sua transparência e cor, e prévia ao vivo, em Ajustes > Widgets.
