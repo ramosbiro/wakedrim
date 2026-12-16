@@ -68,6 +68,13 @@ Quem usa muitos alarmes conhece a dor: trocou de celular, perde tudo. O Wakedrim
 </td></tr>
 </table>
 
+<div align="center"><img src="imagens/cidades.png" width="30%" alt="Relógio mundial com a barra do tempo" /> <img src="imagens/cronometro.png" width="30%" alt="Cronômetro com voltas" /> <img src="imagens/timer.png" width="30%" alt="Três timers" /></div>
+
+**Relógio mundial, cronômetro e timer**
+- Arraste a barra e veja que horas serão em cada cidade; a cor do cartão é a do céu de lá
+- Vários timers ao mesmo tempo, com nome e som, tocando como um alarme
+- Cronômetro com voltas, que segue contando mesmo se o celular reiniciar
+
 <div align="center"><img src="imagens/tempo.png" width="30%" alt="Alarme tocando com a chuva de verdade ao fundo" /> <img src="imagens/lixeira.png" width="30%" alt="Lixeira com restaurar" /> <img src="imagens/ajustes.png" width="30%" alt="Ajustes por assunto" /> <img src="imagens/cores.png" width="30%" alt="Seletor de cores" /> <img src="imagens/sobre.png" width="30%" alt="Sobre, com o histórico" /></div>
 
 ## Como instalar
@@ -86,7 +93,7 @@ Kotlin Multiplatform e Compose Multiplatform, com agendamento nativo do Android.
 ## Próximos passos
 - [x] Widgets de relógio, mundial e próximo alarme
 - [x] Previsão do tempo na tela do alarme
-- [ ] Relógio mundial, cronômetro e timer no app
+- [x] Relógio mundial, cronômetro e timer no app
 - [ ] Resumo do dia ao acordar
 - [x] 52 idiomas, com tela da direita para a esquerda em árabe, hebraico, persa e urdu
 - [ ] Sincronização entre aparelhos

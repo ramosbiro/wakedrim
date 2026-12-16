@@ -30,6 +30,7 @@ If you rely on many alarms, you know the pain: new phone, everything gone. Waked
 - Type the time (0730) or spin the wheel; drag across days to select them
 - Specific dates, names, duplicate, skip next, swipe to delete with undo
 - Deleted alarms and groups stay 30 days in the **trash**, ready to restore; pick a color per alarm, per group or for all
+- **World clock, stopwatch and timer**: drag the bar to see what time it will be in each city; several named timers at once, ringing like an alarm; laps, and a stopwatch that survives a restart
 - **Weather forecast on the alarm screen**: the real sky when it rings, with the temperature and the hours ahead
 - Pop-up or full screen; pull the sun up to stop; volume buttons snooze
 - Heads-up before ringing; speaks the time and alarm name when stopped
@@ -38,6 +39,8 @@ If you rely on many alarms, you know the pain: new phone, everything gone. Waked
 - Home screen widget to turn a group on or off
 - **Five more widgets**: next alarm with countdown, digital, vertical digital, analog and world clock, each with its own transparency and color. <br><img src="imagens/widgets.png" width="420" alt="Widgets on the home screen and in the gallery" />
 - **Wear OS watch app** (beta): vibrates on your wrist, and Snooze or Stop works on both devices. <br><img src="imagens/relogio.png" width="150" alt="Alarm ringing on the watch" />
+
+<div align="center"><img src="imagens/cidades.png" width="30%" alt="World clock" /> <img src="imagens/cronometro.png" width="30%" alt="Stopwatch with laps" /> <img src="imagens/timer.png" width="30%" alt="Three timers" /></div>
 
 <div align="center"><img src="imagens/grupo.png" width="24%" alt="Alarm group" /> <img src="imagens/quando-tocar.png" width="24%" alt="Ringing options" /> <img src="imagens/vai-tocar.png" width="24%" alt="Will it ring check" /> <img src="imagens/cores.png" width="24%" alt="Color picker" /></div>
 

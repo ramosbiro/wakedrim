@@ -1,5 +1,12 @@
 # Versões
 
+## 0.9.0 — 16/12/2026
+- Relógio mundial, cronômetro e timer: quatro abas embaixo, e o tempo que está correndo aparece na própria aba.
+- Relógio mundial: arraste a barra e veja que horas serão em cada cidade quando aqui for outra hora.
+- Vários timers ao mesmo tempo, com nome e som. Tocam como um alarme, mesmo com o app fechado ou a tela apagada.
+- Cronômetro com voltas, a mais rápida em verde e a mais lenta em vermelho. Continua contando se o celular reiniciar.
+- Timer e cronômetro ficam nas notificações, com pausar, mais um minuto e volta.
+
 ## 0.8.0 — 16/12/2026
 - A cor ao lado dos alarmes agora pode ser desligada: use "Mostrar a cor" em Ajustes > Aparência, no grupo ou no alarme.
 - Segurar um grupo ou um alarme abre um menu pequeno, colado nele.
