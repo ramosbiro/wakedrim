@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wakedrim: o despertador que se adapta a você</title>
+<meta name="description" content="Despertador para Android com grupos de alarmes, cópia na sua conta Google, sons próprios, widgets e 52 idiomas. Sem anúncios e sem cadastro.">
+<meta property="og:title" content="Wakedrim: o despertador que se adapta a você">
+<meta property="og:description" content="Grupos de alarmes, cópia na sua conta Google, sons próprios, widgets e 52 idiomas. Sem anúncios.">
+<meta property="og:image" content="https://ramosbiro.github.io/wakedrim/img/capa.jpg">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0b0f26">
+<link rel="icon" href="icone.svg" type="image/svg+xml">
+<link rel="preload" href="fontes/jost-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<canvas id="ceu" aria-hidden="true"></canvas>
+<header>
+  <a class="marca" href="#inicio"><img src="icone.svg" alt="" width="36" height="36"><span>Wakedrim</span></a>
+  <output class="hora" aria-hidden="true">03:12</output>
+  <nav><button class="idioma" type="button">EN</button><a class="botao" href="https://github.com/ramosbiro/wakedrim/releases/latest" data-en="Download">Baixar</a></nav>
+</header>
+
+<main>
+  <section id="inicio" class="dupla" data-h="3.2">
+    <div>
+      <h1 data-en="Sleep well. It wakes you up.">Pode dormir. Ele acorda você.</h1>
+      <p class="guia" data-en="Wakedrim is an alarm clock for Android that rings on time, keeps your alarms when you change phones and looks the way you like.">O Wakedrim é um despertador para Android que toca na hora, guarda seus alarmes quando você troca de celular e fica com a sua cara.</p>
+      <div class="acoes"><a class="botao" href="https://github.com/ramosbiro/wakedrim/releases/latest" data-en="Download for Android">Baixar para Android</a><a class="botao sutil" href="#toque" data-en="Skip to 6:30">Pular para as 6h30</a></div>
+    </div>
+    <div class="fone"><img src="img/inicio.webp" width="540" height="1125" alt="Tela inicial com o próximo alarme, os grupos e a lista de alarmes"></div>
+  </section>
+
+  <section class="dupla" data-h="3.9">
+    <div>
+      <h2 data-en="Will it ring? It checks first.">Vai tocar? Ele confere antes.</h2>
+      <p data-en="Wakedrim checks notifications, exact time, lock screen and battery saving, and shows what is missing. If in doubt, run a 10-second test.">O Wakedrim confere notificações, hora exata, tela bloqueada e economia de bateria, e mostra o que falta. Na dúvida, faça o teste de 10 segundos.</p>
+      <ul>
+        <li data-en="Rings even with the alarm volume at zero">Toca mesmo com o volume do alarme zerado</li>
+        <li data-en="Rings if the phone restarts overnight, before you enter the PIN">Toca se o celular reiniciar de madrugada, antes da senha</li>
+        <li data-en="Warns you ahead, so you can skip just that one">Avisa antes, para você pular só aquele</li>
+      </ul>
+    </div>
+    <div class="fone"><img loading="lazy" src="img/vai-tocar.webp" width="540" height="1125" alt="Lista de conferência: notificações, hora exata, tela bloqueada e bateria"></div>
+  </section>
+
+  <section class="dupla" data-h="4.6" id="grupos">
+    <div>
+      <h2 data-en="On vacation? Turn off work.">Entrou de férias? Desligue o trabalho.</h2>
+      <p data-en="Drag one alarm onto another and you have a group. One tap turns everything off. When you turn it back on, only the ones you were using return. Try it here:">Arraste um alarme sobre outro e pronto: virou grupo. Um toque desliga tudo. Ao religar, voltam só os que você usava. Experimente aqui:</p>
+    </div>
+    <div class="grupo" role="group" aria-label="Trabalho">
+      <div class="linha mestre"><div><b data-en="Work">Trabalho</b><small class="conta">2/3</small></div><button class="chave" role="switch" aria-checked="true" aria-label="Trabalho"></button></div>
+      <div class="linha"><div><time>05:40</time><small data-en="Wake up · Monday to Friday">Acordar · segunda a sexta</small></div><button class="chave" role="switch" aria-checked="true" aria-label="05:40"></button></div>
+      <div class="linha"><div><time>05:50</time><small data-en="Coffee · Monday to Friday">Café · segunda a sexta</small></div><button class="chave" role="switch" aria-checked="true" aria-label="05:50"></button></div>
+      <div class="linha"><div><time>06:00</time><small data-en="Leave home · Monday to Friday">Sair de casa · segunda a sexta</small></div><button class="chave" role="switch" aria-checked="false" aria-label="06:00"></button></div>
+    </div>
+  </section>
+
+  <section class="centro" data-h="5.1">
+    <h2 data-en="New phone, same alarms.">Celular novo, os mesmos alarmes.</h2>
+    <p data-en="Android backup keeps everything in your Google account and brings it back on the new phone, groups and repeats included, already set to ring. You can also save a copy to a file.">O backup do Android guarda tudo na sua conta Google e devolve no celular novo, com grupos e repetições, já marcado para tocar. Também dá para salvar uma cópia em arquivo.</p>
+    <svg class="troca" viewBox="0 0 520 200" role="img" aria-label="Alarmes passando do celular antigo para o novo"><g fill="none" stroke="#f4ecdd" stroke-width="3"><rect x="22" y="10" width="96" height="180" rx="16" opacity=".45"/><rect x="402" y="10" width="96" height="180" rx="16"/></g><path d="M130 100C210 20 310 20 390 100" fill="none" stroke="#ffa552" stroke-width="2" stroke-dasharray="2 9" stroke-linecap="round"/><g class="viajam" fill="#ffa552"><rect width="68" height="20" rx="7"/><rect width="68" height="20" rx="7"/><rect width="68" height="20" rx="7"/><rect width="68" height="20" rx="7"/></g></svg>
+  </section>
+
+  <section class="preso" id="cara" data-h="5.5">
+    <div class="dupla fixo">
+      <div class="passos">
+        <div><h2 data-en="Dark for the night">Escuro para a noite</h2><p data-en="Everything on one screen: the next alarm, how long until it rings, and your groups.">Tudo numa tela só: o próximo alarme, quanto falta para tocar e os seus grupos.</p></div>
+        <div><h2 data-en="Any color you like">Qualquer cor que você quiser</h2><p data-en="Ready-made sets or your own: background, cards, text and accent, each with its own transparency.">Combinações prontas ou as suas: fundo, cartões, texto e destaque, cada um com a sua transparência.</p></div>
+        <div><h2 data-en="Light for the day">Claro para o dia</h2><p data-en="Light, dark or following the system, with an animated background or your own photo.">Claro, escuro ou seguindo o sistema, com fundo animado ou uma foto sua.</p></div>
+      </div>
+      <div class="fone telas"><img src="img/inicio.webp" width="540" height="1125" alt="Tema escuro"><img src="img/cores.webp" width="540" height="1125" alt="Seletor de cores"><img src="img/claro.webp" width="540" height="1125" alt="Tema claro"></div>
+    </div>
+  </section>
+
+  <section class="preso" id="toque" data-h="6.47">
+    <div class="fixo tocando">
+      <p class="relogio">06:30</p>
+      <p class="nome"><span class="antes" data-en="Wake up">Acordar</span><span class="depois" data-en="Good morning.">Bom dia.</span></p>
+      <div class="anel"><i></i><i></i><i></i><svg viewBox="0 0 300 300" aria-hidden="true"><circle cx="150" cy="150" r="128"/><path d="M139 34l11-11 11 11M139 266l11 11 11-11M34 139l-11 11 11 11M266 139l11 11-11 11"/></svg><button id="sol" type="button" data-en-label="Pull the sun to stop the alarm" aria-label="Puxe o sol para parar o alarme"></button></div>
+      <p class="dica" data-en="Pull the sun out of the circle">Puxe o sol para fora do círculo</p>
+    </div>
+  </section>
+
+  <section class="dia" data-h="7.5">
+    <div class="centro"><h2 data-en="The time on your home screen">A hora na sua tela inicial</h2>
+    <p data-en="Six widgets, each with its own color and transparency. These are running now:">Seis widgets, cada um com a sua cor e transparência. Estes estão funcionando agora:</p></div>
+    <div class="widgets">
+      <div class="w"><small data-en="Next alarm">Próximo alarme</small><b class="grande">06:30</b><small class="falta"></small></div>
+      <div class="w"><b class="grande agora"></b><small class="data"></small></div>
+      <div class="w analogico"><svg viewBox="0 0 200 200" role="img" aria-label="Relógio analógico"><circle cx="100" cy="100" r="92" fill="#f7f0e2"/><g class="marcas" stroke="#1b1f4b" stroke-width="3" stroke-linecap="round"></g><path class="ph" d="M100 108V58" stroke="#1b1f4b" stroke-width="8" stroke-linecap="round"/><path class="pm" d="M100 110V34" stroke="#1b1f4b" stroke-width="5" stroke-linecap="round"/><path class="ps" d="M100 116V28" stroke="#d9601a" stroke-width="2.5" stroke-linecap="round"/><circle cx="100" cy="100" r="6" fill="#d9601a"/></svg></div>
+      <div class="w mundo"></div>
+    </div>
+  </section>
+
+  <section class="dia dupla" data-h="7.9">
+    <div>
+      <h2 data-en="26 sounds made for it">26 sons feitos para ele</h2>
+      <p data-en="From a slow dawn to the one that gets you out of bed. Your phone's ringtones and your own songs work too. Listen:">Do amanhecer devagar ao que tira qualquer pessoa da cama. Os toques do aparelho e as suas músicas também servem. Ouça:</p>
+      <div class="sons">
+        <button type="button" data-som="alvorada" data-en="Dawn">Alvorada</button><button type="button" data-som="lago" data-en="Lake">Lago</button><button type="button" data-som="passaros" data-en="Birds">Pássaros</button><button type="button" data-som="carrilhao" data-en="Chimes">Carrilhão</button><button type="button" data-som="bossa" data-en="Bossa">Bossa</button><button type="button" data-som="arcade" data-en="Arcade">Arcade</button>
+      </div>
+    </div>
+    <figure class="pulso"><img loading="lazy" src="img/relogio.webp" width="454" height="454" alt="Alarme tocando no relógio, com Parar e Adiar"><figcaption data-en="On your wrist: the Wear OS watch vibrates, and Snooze or Stop works on both. In beta.">No pulso: o relógio Wear OS vibra, e Adiar ou Parar vale nos dois aparelhos. Em beta.</figcaption></figure>
+  </section>
+
+  <section class="dia centro linguas" data-h="8.2">
+    <h2 data-en="Good morning in 52 languages">Bom dia em 52 idiomas</h2>
+    <p class="saudacao" aria-hidden="true"></p>
+  </section>
+
+  <section class="dia centro" id="baixar" data-h="8.6">
+    <h2 data-en="Tomorrow, wake up with it.">Amanhã, acorde com ele.</h2>
+    <p data-en="Download the file, open it and allow the installation. After that it updates itself. Android 8 or later, no ads, no sign-up.">Baixe o arquivo, abra e permita a instalação. Depois disso ele se atualiza sozinho. Android 8 ou mais novo, sem anúncios e sem cadastro.</p>
+    <div class="acoes"><a class="botao" href="https://github.com/ramosbiro/wakedrim/releases/latest" data-en="Download for Android">Baixar para Android</a><a class="botao sutil" href="https://github.com/ramosbiro/wakedrim/issues/new" data-en="Send a suggestion">Enviar sugestão</a></div>
+  </section>
+</main>
+<footer><span>© 2026 Leandro Ramos</span><a href="https://github.com/ramosbiro/wakedrim">GitHub</a><a href="https://github.com/ramosbiro/wakedrim/blob/main/CHANGELOG.md" data-en="Version history">Histórico de versões</a><a href="https://ramosbiro.github.io/vrumbi/">Vrumbi</a></footer>
+<script src="ceu.js"></script>
+</body>
+</html>

@@ -5,7 +5,7 @@
 [![version](https://img.shields.io/github/v/release/ramosbiro/wakedrim?label=version&color=D9601A)](https://github.com/ramosbiro/wakedrim/releases/latest) ![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-Compose-7F52FF?logo=kotlin&logoColor=white) ![Languages](https://img.shields.io/badge/Languages-52-4FB3F2)
 
 ### [⬇️ Download for Android](https://github.com/ramosbiro/wakedrim/releases/latest)
-[Português](./README.md) · [Version history](./CHANGELOG.md) · [Send a suggestion](https://github.com/ramosbiro/wakedrim/issues/new)
+**[Website](https://ramosbiro.github.io/wakedrim/?lang=en)** · [Português](./README.md) · [Version history](./CHANGELOG.md) · [Send a suggestion](https://github.com/ramosbiro/wakedrim/issues/new)
 
 </div>
 
