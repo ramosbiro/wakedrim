@@ -1,5 +1,10 @@
 # Versões
 
+## 0.9.2 — 17/12/2026
+- O alarme toca mais alto: o volume vai até o máximo do celular e nasce em 100%. Quem nunca mexeu no volume passa a 100%; quem escolheu outro valor continua com ele.
+- Começar baixinho ficou mais natural: sobe por igual e chega ao máximo em 20 segundos, não mais em 30.
+- Sons mais parelhos: Samba, Bossa, Gongo e outros soavam bem mais baixos que o resto.
+
 ## 0.9.1 — 16/12/2026
 - A atualização aparece enquanto baixa: barra com a porcentagem em todas as abas e na área de notificação.
 
