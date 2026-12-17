@@ -1,5 +1,11 @@
 # Versões
 
+## 0.10.0 — 17/12/2026
+- Widget de grupo refeito: nome inteiro, horários e uma chave para ligar tudo; maior, mostra cada alarme com a chave dele. O fundo branco que escondia o nome foi corrigido.
+- Todos os widgets podem ser personalizados: cor e transparência do fundo, cor e tamanho da letra, destaque, cantos e contorno, com combinações prontas e prévia na hora.
+- Ajustes > Widgets mostra os que já estão na tela inicial, para mudar por ali.
+- Os relógios e o próximo alarme mostram o nome do alarme ou do grupo.
+
 ## 0.9.2 — 17/12/2026
 - O alarme toca mais alto: o volume vai até o máximo do celular e nasce em 100%. Quem nunca mexeu no volume passa a 100%; quem escolheu outro valor continua com ele.
 - Começar baixinho ficou mais natural: sobe por igual e chega ao máximo em 20 segundos, não mais em 30.
