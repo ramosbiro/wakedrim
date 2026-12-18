@@ -1,5 +1,8 @@
 # Versões
 
+## 0.11.0 — 18/12/2026
+- Nota no alarme: escreva o remédio, a dose ou o lembrete, e ela aparece grande na tela quando o alarme tocar, na notificação e no relógio.
+
 ## 0.10.0 — 17/12/2026
 - Widget de grupo refeito: nome inteiro, horários e uma chave para ligar tudo; maior, mostra cada alarme com a chave dele. O fundo branco que escondia o nome foi corrigido.
 - Todos os widgets podem ser personalizados: cor e transparência do fundo, cor e tamanho da letra, destaque, cantos e contorno, com combinações prontas e prévia na hora.
