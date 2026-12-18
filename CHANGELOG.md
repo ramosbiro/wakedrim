@@ -1,5 +1,8 @@
 # Versões
 
+## 0.11.1 — 18/12/2026
+- A nota do alarme virou uma linha simples na lista, junto de Som, Vibrar e Adiar, e cresce sozinha enquanto você escreve.
+
 ## 0.11.0 — 18/12/2026
 - Nota no alarme: escreva o remédio, a dose ou o lembrete, e ela aparece grande na tela quando o alarme tocar, na notificação e no relógio.
 
