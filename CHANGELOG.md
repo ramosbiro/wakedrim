@@ -1,5 +1,9 @@
 # Versões
 
+## 0.12.2 — 19/12/2026
+- A bola de desligar fica longe do sol, a um terço da altura da tela; com o dedo no sol, o resto da tela some e ela fica por cima de tudo. A pergunta para desligar ganhou o visual do app.
+- Alarme novo segue o último que você salvou: repetição, som, vibrar, soneca (minutos e vezes) e tela do alarme.
+
 ## 0.12.1 — 19/12/2026
 - Na bola vermelha, segurando, o vermelho vai enchendo até preencher o círculo; aí vem a pergunta para desligar.
 
