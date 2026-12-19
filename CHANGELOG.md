@@ -1,5 +1,8 @@
 # Versões
 
+## 0.12.1 — 19/12/2026
+- Na bola vermelha, segurando, o vermelho vai enchendo até preencher o círculo; aí vem a pergunta para desligar.
+
 ## 0.12.0 — 18/12/2026
 - Você escolhe o que puxar o sol faz na tela cheia (Ajustes > Quando tocar): os dois (para os lados adia; até a bola vermelha, segurando, desliga), adiar ou parar.
 - Para não desligar sem querer, dormindo: antes de desligar pela tela cheia o Wakedrim pergunta "Desligar o alarme?". Sem resposta em 10 s, ele continua tocando. Dá para tirar a pergunta nos Ajustes.
