@@ -1,5 +1,8 @@
 # Versões
 
+## 0.12.4 — 19/12/2026
+- Toda escolha agora tem Cancelar e OK embaixo: tela do alarme, som, soneca, cor do alarme e do grupo, cores e imagem da aparência, som do timer. A escolha só vale no OK; Cancelar volta ao que estava.
+
 ## 0.12.3 — 19/12/2026
 - Cores mais discretas na tela do alarme: soneca em âmbar suave e a bola de desligar num vermelho apagado. Na última vez que o alarme toca, sem soneca sobrando, o sol fica vermelho ao sair do círculo: soltar ali desliga.
 
