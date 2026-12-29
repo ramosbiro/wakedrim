@@ -1,5 +1,8 @@
 # Versões
 
+## 0.13.0 — 29/12/2026
+- Cronômetro programado (Cronômetro › Programado): etapas com o tempo de cada uma e o bip que toca quando ela acaba (1, 2, 3 ou longo), bloco que se repete, aquecimento e desaquecimento, bips 3-2-1 antes de cada troca, etapas que esperam o seu toque e o modo com o tempo total subindo. Modelos prontos para corrida (tiros com descanso, intervalado, pirâmide), Tabata, séries e Pomodoro. Segue com a tela apagada e mostra a etapa na notificação, com pausar, pular e parar.
+
 ## 0.12.4 — 19/12/2026
 - Toda escolha agora tem Cancelar e OK embaixo: tela do alarme, som, soneca, cor do alarme e do grupo, cores e imagem da aparência, som do timer. A escolha só vale no OK; Cancelar volta ao que estava.
 
