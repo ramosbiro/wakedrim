@@ -1,9 +1,9 @@
 {
   "nome": "Wakedrim",
-  "versao": "0.14.0",
-  "codigo": 24,
+  "versao": "0.15.0",
+  "codigo": 25,
   "data": "30/12/2026",
-  "apk": "https://github.com/ramosbiro/wakedrim/releases/download/v0.14.0/Wakedrim-0.14.0.apk",
-  "sha256": "8a72cba4f6beb75f5ee0d41d07deadaa5da450ea5657c326eebac3f0f4a413d6",
-  "tamanho": 3906395
+  "apk": "https://github.com/ramosbiro/wakedrim/releases/download/v0.15.0/Wakedrim-0.15.0.apk",
+  "sha256": "5b9b0985a9d6da187f9c48a44934243dce597d34b8e72efb1a91ccaa093bd7e5",
+  "tamanho": 3922779
 }

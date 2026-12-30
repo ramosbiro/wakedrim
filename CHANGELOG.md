@@ -1,5 +1,10 @@
 # Versões
 
+## 0.15.0 — 30/12/2026
+- O efeito agora é a própria bola: ele fica no lugar do sol, acompanha o dedo e carrega pedaço por pedaço na cor vermelha até a bola vermelha, onde o alarme desliga. O sol liso continua na opção Simples.
+- Biblioteca de anéis em estilo painel: 31 prontos e a aba Montar, com 12 peças por fora, 12 no meio e 10 por dentro (1.440 combinações), botão Sortear, miolo de energia ligado ou desligado, tamanho e cor, tudo com prévia ao vivo. Os doze efeitos de energia continuam e podem ir junto com o anel.
+- Correção: se o app tivesse sido parado à força e fosse aberto logo depois da hora de um alarme, o Android podia recusar o toque e o app fechava. Agora ele toca em seguida.
+
 ## 0.14.0 — 30/12/2026
 - Desligar ficou direto: leve o dedo até a bola vermelha e fique nela por um instante; o alarme desliga sozinho, sem a pergunta de sim ou não. Quem prefere a pergunta liga em Ajustes > Quando tocar.
 - Doze efeitos de energia em volta do sol da tela cheia: vórtice, raios, plasma, reator, órbitas, corrente, neon, bolhas, fogo, galáxia, ondas e líquido. Carregam quando você põe o dedo, acompanham o dedo e ficam vermelhos até desligar. Dá para juntar até três e escolher a cor, com prévia ao vivo. O sol simples continua na lista.
