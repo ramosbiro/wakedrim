@@ -1,5 +1,9 @@
 # Versões
 
+## 0.14.0 — 30/12/2026
+- Desligar ficou direto: leve o dedo até a bola vermelha e fique nela por um instante; o alarme desliga sozinho, sem a pergunta de sim ou não. Quem prefere a pergunta liga em Ajustes > Quando tocar.
+- Doze efeitos de energia em volta do sol da tela cheia: vórtice, raios, plasma, reator, órbitas, corrente, neon, bolhas, fogo, galáxia, ondas e líquido. Carregam quando você põe o dedo, acompanham o dedo e ficam vermelhos até desligar. Dá para juntar até três e escolher a cor, com prévia ao vivo. O sol simples continua na lista.
+
 ## 0.13.0 — 29/12/2026
 - Cronômetro programado (Cronômetro › Programado): etapas com o tempo de cada uma e o bip que toca quando ela acaba (1, 2, 3 ou longo), bloco que se repete, aquecimento e desaquecimento, bips 3-2-1 antes de cada troca, etapas que esperam o seu toque e o modo com o tempo total subindo. Modelos prontos para corrida (tiros com descanso, intervalado, pirâmide), Tabata, séries e Pomodoro. Segue com a tela apagada e mostra a etapa na notificação, com pausar, pular e parar.
 
