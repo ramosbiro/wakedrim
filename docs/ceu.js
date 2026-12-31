@@ -140,13 +140,13 @@ $$('.sons button').forEach((b) => b.addEventListener('click', () => {
 $('.marcas').innerHTML = Array.from({ length: 12 }, (_, i) => `<path d="M100 ${i % 3 ? 18 : 16}v${i % 3 ? 5 : 12}" transform="rotate(${i * 30} 100 100)"/>`).join('');
 const CIDADES = [['São Paulo', 'São Paulo', 'America/Sao_Paulo'], ['Nova York', 'New York', 'America/New_York'], ['Londres', 'London', 'Europe/London'], ['Calcutá', 'Kolkata', 'Asia/Kolkata'], ['Tóquio', 'Tokyo', 'Asia/Tokyo']];
 function segundo() {
-    const d = new Date(), s = d.getSeconds(), m = d.getMinutes() + s / 60, h = d.getHours() + m / 60, loc = lg === 'pt' ? 'pt-BR' : 'en-US';
+    const d = new Date(), s = d.getSeconds(), m = d.getMinutes() + s / 60, h = d.getHours() + m / 60, loc = LOCAL();
     $('.agora.grande').textContent = d.toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' });
     $('.data').textContent = d.toLocaleDateString(loc, { weekday: 'long', day: 'numeric', month: 'long' });
     $('.ph').setAttribute('transform', `rotate(${h * 30} 100 100)`); $('.pm').setAttribute('transform', `rotate(${m * 6} 100 100)`); $('.ps').setAttribute('transform', `rotate(${s * 6} 100 100)`);
     const falta = Math.ceil((((6.5 - h) + 24) % 24) * 60), hh = Math.floor(falta / 60), mm = falta % 60;
-    $('.falta').textContent = lg === 'pt' ? `toca em ${hh} h ${mm} min` : `rings in ${hh} h ${mm} min`;
-    $('.mundo').innerHTML = CIDADES.map(([pt, en, z]) => `<div><span>${lg === 'pt' ? pt : en}</span><time>${d.toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit', timeZone: z })}</time></div>`).join('');
+    $('.falta').textContent = T('toca em {0} h {1} min', 'rings in {0} h {1} min').replace('{0}', hh).replace('{1}', mm);
+    $('.mundo').innerHTML = CIDADES.map(([pt, en, z]) => `<div><span>${T(pt, en)}</span><time>${d.toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit', timeZone: z })}</time></div>`).join('');
 }
 const BOM_DIA = ['Bom dia', 'Good morning', 'Buenos días', 'Bonjour', 'Guten Morgen', 'Buongiorno', 'おはよう', 'Доброе утро', 'صباح الخير', '早上好', '좋은 아침', 'Dzień dobry', 'God morgon', 'Καλημέρα', 'Günaydın', 'सुप्रभात', 'Selamat pagi', 'Dobré ráno', 'Goedemorgen', 'בוקר טוב', 'Chào buổi sáng', 'Bună dimineața', 'Добрий ранок', 'God morgen'];
 let vez = 0;
@@ -155,14 +155,18 @@ saudacao.textContent = BOM_DIA[0];
 setInterval(() => { if (document.hidden) return; saudacao.classList.add('some'); setTimeout(() => { vez = (vez + 1) % BOM_DIA.length; saudacao.textContent = BOM_DIA[vez]; saudacao.classList.remove('some'); }, calmo ? 0 : 350); }, calmo ? 4000 : 1900);
 
 let lg = new URLSearchParams(location.search).get('lang') || localStorage.getItem('idioma') || (navigator.language.startsWith('pt') ? 'pt' : 'en');
+let dizer = (t) => t, lingua = lg === 'pt' ? 'pt' : 'en'; // o texto no idioma escolhido, a partir do inglês
+const LOCAL = () => ({ pt: 'pt-BR', en: 'en-US', zh: 'zh-CN', ar: 'ar-u-nu-latn' }[lingua] || lingua);
+const T = (pt, en) => (lg === 'pt' ? pt : dizer(en)), idioma = $('.idioma');
 function traduzir() {
     raiz.lang = lg === 'pt' ? 'pt-BR' : 'en';
     $$('[data-en]').forEach((e) => { e.dataset.pt ??= e.textContent; e.textContent = lg === 'pt' ? e.dataset.pt : e.dataset.en; });
-    sol.dataset.pt ??= sol.getAttribute('aria-label'); sol.setAttribute('aria-label', lg === 'pt' ? sol.dataset.pt : sol.dataset.enLabel);
-    $('.idioma').textContent = lg === 'pt' ? 'EN' : 'PT'; $('.idioma').setAttribute('aria-label', lg === 'pt' ? 'English' : 'Português');
+    sol.dataset.ptLabel ??= sol.getAttribute('aria-label'); sol.setAttribute('aria-label', lg === 'pt' ? sol.dataset.ptLabel : sol.dataset.enLabel);
+    document.title = T('Wakedrim: o despertador que se adapta a você', 'Wakedrim: the alarm clock that adapts to you');
+    idioma.textContent = lg === 'pt' ? 'EN' : 'PT'; idioma.setAttribute('aria-label', lg === 'pt' ? 'English' : 'Português');
     segundo();
 }
-$('.idioma').addEventListener('click', () => { lg = lg === 'pt' ? 'en' : 'pt'; localStorage.setItem('idioma', lg); traduzir(); medir(); });
+idioma.addEventListener('click', () => { lg = lg === 'pt' ? 'en' : 'pt'; localStorage.setItem('idioma', lg); traduzir(); medir(); });
 
 let pedido = 0, ultimo = 0;
 const pedir = () => { pedido ||= requestAnimationFrame(quadro); };
@@ -194,3 +198,5 @@ traduzir(); setInterval(segundo, 1000);
 addEventListener('scroll', pedir, { passive: true }); addEventListener('resize', medir); addEventListener('load', medir); document.addEventListener('visibilitychange', pedir);
 document.fonts?.ready.then(medir);
 medir();
+// os outros idiomas, com as bandeiras, e o movimento; sem eles o botão acima continua valendo
+import('/idiomas/vida.js?v=2').then((m) => m.page(idioma, new URL('textos.js?v=1', document.baseURI).href, (k, diz) => { lingua = k; lg = k === 'pt' ? 'pt' : 'en'; dizer = diz; traduzir(); medir(); }, { cards: '.dupla:not(#inicio, .fixo) > div:first-child, .w, .pulso, .gift', leads: '.centro > h2' })).catch(() => {});
