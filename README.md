@@ -104,6 +104,9 @@ Arquitetura, decisões, números e limites: **[TECNOLOGIA.md](./TECNOLOGIA.md)**
 - [ ] Sincronização entre aparelhos
 - [ ] Google Play e iPhone
 
+## Apoie
+Este projeto é feito por uma pessoa só, nas horas livres, e é gratuito, sem anúncios e sem cadastro. Se ele foi útil para você, o seu apoio, de qualquer valor, ajuda a dar continuidade ao trabalho. **[Apoiar por Pix](https://ramosbiro.github.io/apoio/?lang=pt)**
+
 ---
 <div align="center">
 
