@@ -1,5 +1,8 @@
 # Versões
 
+## 0.16.0 — 31/12/2026
+- Um coração no alto da lista e um cartão nos Ajustes abrem a página de apoio ao projeto, para quem quiser. Depois de duas semanas de uso o app convida uma vez só, nunca com um alarme tocando.
+
 ## 0.15.0 — 30/12/2026
 - O efeito agora é a própria bola: ele fica no lugar do sol, acompanha o dedo e carrega pedaço por pedaço na cor vermelha até a bola vermelha, onde o alarme desliga. O sol liso continua na opção Simples.
 - Biblioteca de anéis em estilo painel: 31 prontos e a aba Montar, com 12 peças por fora, 12 no meio e 10 por dentro (1.440 combinações), botão Sortear, miolo de energia ligado ou desligado, tamanho e cor, tudo com prévia ao vivo. Os doze efeitos de energia continuam e podem ir junto com o anel.
