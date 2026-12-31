@@ -52,7 +52,7 @@ Quem usa muitos alarmes conhece a dor: trocou de celular, perde tudo. O Wakedrim
 **Na hora de tocar**
 - Pop-up ou tela cheia, você escolhe
 - **Previsão do tempo na tela do alarme**: o céu de verdade na hora do toque, com a temperatura e as próximas horas
-- Puxe o sol para cima para parar
+- Leve o sol até a bola vermelha e segure para parar; puxe para o lado para adiar
 - Soneca de 1 a 30 minutos, também pelos botões de volume
 - Aviso antes, com opção de pular só aquele
 - Fala a hora e o nome do alarme ao parar
@@ -68,14 +68,14 @@ Quem usa muitos alarmes conhece a dor: trocou de celular, perde tudo. O Wakedrim
 </td></tr>
 </table>
 
-<div align="center"><img src="imagens/cidades.png" width="30%" alt="Relógio mundial com a barra do tempo" /> <img src="imagens/cronometro.png" width="30%" alt="Cronômetro com voltas" /> <img src="imagens/timer.png" width="30%" alt="Três timers" /></div>
+<div align="center"><img src="imagens/cidades.png" width="30%" alt="Relógio mundial com a barra do tempo" /> <img src="imagens/cronometro.png" width="30%" alt="Cronômetro com voltas" /> <img src="imagens/programado.png" width="30%" alt="Cronômetro programado" /> <img src="imagens/timer.png" width="30%" alt="Três timers" /></div>
 
 **Relógio mundial, cronômetro e timer**
 - Arraste a barra e veja que horas serão em cada cidade; a cor do cartão é a do céu de lá
 - Vários timers ao mesmo tempo, com nome e som, tocando como um alarme
 - Cronômetro com voltas, que segue contando mesmo se o celular reiniciar
 
-<div align="center"><img src="imagens/tempo.png" width="30%" alt="Alarme tocando com a chuva de verdade ao fundo" /> <img src="imagens/lixeira.png" width="30%" alt="Lixeira com restaurar" /> <img src="imagens/ajustes.png" width="30%" alt="Ajustes por assunto" /> <img src="imagens/cores.png" width="30%" alt="Seletor de cores" /> <img src="imagens/sobre.png" width="30%" alt="Sobre, com o histórico" /></div>
+<div align="center"><img src="imagens/aneis.png" width="30%" alt="Efeito ao desligar, montado em três partes" /> <img src="imagens/desligar.png" width="30%" alt="Alarme sendo desligado" /> <img src="imagens/lixeira.png" width="30%" alt="Lixeira com restaurar" /> <img src="imagens/ajustes.png" width="30%" alt="Ajustes por assunto" /> <img src="imagens/cores.png" width="30%" alt="Seletor de cores" /> <img src="imagens/sobre.png" width="30%" alt="Sobre, com o histórico" /></div>
 
 ## Como instalar
 1. Baixe o `.apk` da [última versão](https://github.com/ramosbiro/wakedrim/releases/latest) e abra.
@@ -88,7 +88,12 @@ Depois disso, ele se atualiza sozinho.
 Sem anúncios, sem cadastro e sem coleta de dados. Os alarmes ficam no aparelho e no backup do Android, na sua conta Google. O app só usa a internet para saber se há versão nova aqui no GitHub e, se você escolher uma região, para buscar a previsão do tempo. Nesse caso vai só a região aproximada, sem nada que identifique você. A previsão é do [MET Norway](https://www.met.no/) (CC BY 4.0).
 
 ## Tecnologia
-Kotlin Multiplatform e Compose Multiplatform, com agendamento nativo do Android. Sons sintetizados por código, especialmente para o app. Cada versão passa por testes automáticos das regras de horário, inclusive horário de verão.
+- **Stack:** Kotlin Multiplatform, Compose Multiplatform, kotlinx-datetime, AlarmManager, Wear OS Data Layer e um serviço de previsão em Cloudflare Workers.
+- **Arquitetura:** regras e telas ficam em um módulo comum. Toda alteração passa por um único caminho de escrita, que grava, reagenda os alarmes e atualiza os widgets.
+- **Confiabilidade:** cada alarme tem o próprio agendamento no sistema, e os dados podem ser lidos antes do primeiro desbloqueio.
+- **Qualidade:** 44 testes automatizados das regras, inclusive horário de verão, executados a cada publicação. Sons sintetizados por código, especialmente para o app.
+
+Arquitetura, decisões, números e limites: **[TECNOLOGIA.md](./TECNOLOGIA.md)**.
 
 ## Próximos passos
 - [x] Widgets de relógio, mundial e próximo alarme
