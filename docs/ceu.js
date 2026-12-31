@@ -199,4 +199,4 @@ addEventListener('scroll', pedir, { passive: true }); addEventListener('resize',
 document.fonts?.ready.then(medir);
 medir();
 // os outros idiomas, com as bandeiras, e o movimento; sem eles o botão acima continua valendo
-import('/idiomas/vida.js?v=2').then((m) => m.page(idioma, new URL('textos.js?v=1', document.baseURI).href, (k, diz) => { lingua = k; lg = k === 'pt' ? 'pt' : 'en'; dizer = diz; traduzir(); medir(); }, { cards: '.dupla:not(#inicio, .fixo) > div:first-child, .w, .pulso, .gift', leads: '.centro > h2' })).catch(() => {});
+import('/idiomas/vida.js?v=2').then((m) => m.page(idioma, new URL('textos.js?v=2', document.baseURI).href, (k, diz) => { lingua = k; lg = k === 'pt' ? 'pt' : 'en'; dizer = diz; traduzir(); medir(); }, { cards: '.dupla:not(#inicio, .fixo) > div:first-child, .w, .pulso, .gift', leads: '.centro > h2' })).catch(() => {});
